@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "blockchainanalysis",
+  "displayName": "BlockchainAnalysis.io",
+  "version": "1.0.0",
+  "description": "Read-only on-chain compliance checks: stablecoin issuer freezes and their history, token honeypot checks, token approvals and a wallet verdict.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Is 0x12d66f87a04a9e220743712ce6d9bb1b5616b8fc frozen by any stablecoin issuer on Ethereum?",
+    "Is this token safe to buy? 0xdac17f958d2ee523a2206206994597c13d831ec7 on Ethereum",
+    "Give me a compliance verdict on wallet 0x12d66f87a04a9e220743712ce6d9bb1b5616b8fc on Ethereum"
+  ],
+  "author": {
+    "name": "Aletheia Tech Ltd",
+    "url": "https://blockchainanalysis.io"
+  },
+  "homepage": "https://blockchainanalysis.io/tools/mcp",
+  "repository": "https://github.com/blockchainanalysis/antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["compliance", "aml", "stablecoin", "freeze", "token-security", "wallet-screening", "blockchain", "crypto"]
+}

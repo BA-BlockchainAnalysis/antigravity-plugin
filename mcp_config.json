@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "onchain": {
+      "serverUrl": "https://blockchainanalysis.io/api/mcp/free"
+    }
+  }
+}
