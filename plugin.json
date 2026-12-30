@@ -15,7 +15,7 @@
     "url": "https://blockchainanalysis.io"
   },
   "homepage": "https://blockchainanalysis.io/tools/mcp",
-  "repository": "https://github.com/blockchainanalysis/antigravity-plugin",
+  "repository": "https://github.com/BA-BlockchainAnalysis/antigravity-plugin",
   "license": "MIT",
   "keywords": ["compliance", "aml", "stablecoin", "freeze", "token-security", "wallet-screening", "blockchain", "crypto"]
 }
