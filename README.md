@@ -37,7 +37,7 @@ with a wallet or token address.
 To install it from this repository with the Antigravity CLI:
 
 ```
-agy plugin install https://github.com/blockchainanalysis/antigravity-plugin
+agy plugin install https://github.com/BA-BlockchainAnalysis/antigravity-plugin
 ```
 
 ## Example prompts
